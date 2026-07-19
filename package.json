@@ -1,0 +1,19 @@
+{
+  "name": "nodebb-plugin-kapitalia",
+  "version": "0.1.0",
+  "description": "Kapitalia - ein browserbasiertes Finanz-MMO fuer NodeBB (Alpha 0.1)",
+  "main": "library.js",
+  "nbbpm": {
+    "compat": ">=4.0.0 <5.0.0"
+  },
+  "keywords": [
+    "nodebb",
+    "nodebb-plugin",
+    "game",
+    "finance"
+  ],
+  "dependencies": {
+    "node-cron": "^3.0.3"
+  },
+  "license": "MIT"
+}

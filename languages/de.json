@@ -1,0 +1,59 @@
+{
+	"nav.dashboard": "Dashboard",
+	"nav.career": "Karriere",
+	"nav.market": "Börse",
+	"nav.portfolio": "Portfolio",
+	"nav.business": "Unternehmen",
+	"nav.missions": "Missionen",
+	"nav.ranking": "Rangliste",
+
+	"dashboard.title": "Kapitalia – Dashboard",
+	"dashboard.cash": "Bargeld",
+	"dashboard.net-worth": "Vermögen",
+	"dashboard.level": "Level",
+	"dashboard.career": "Beruf",
+	"dashboard.skill-points": "Skillpunkte",
+	"dashboard.rank": "Rang",
+	"dashboard.progress": "Fortschritt",
+	"dashboard.open-missions": "Offene Missionen",
+	"dashboard.quick-access": "Schnellzugriff",
+	"dashboard.promoted": "Herzlichen Glückwunsch! Du wurdest befördert zu %1.",
+
+	"career.title": "Kapitalia – Karriere",
+	"career.task.valuation": "Arbeitsaufgabe: Unternehmensbewertung (KGV)",
+	"career.task.none": "Aktuell keine Aufgabe verfügbar. Lade die Seite neu.",
+	"career.path": "Karrierepfad",
+	"career.submit": "Antwort abschicken",
+
+	"market.title": "Kapitalia – Börse",
+	"market.locked": "Die Börse wird ab der Karrierestufe „Selbstständig“ freigeschaltet.",
+	"market.stocks": "Aktienmarkt",
+	"market.my-portfolio": "Mein Portfolio",
+	"market.buy": "Kaufen",
+	"market.sell": "Verkaufen",
+
+	"portfolio.title": "Kapitalia – Portfolio",
+	"portfolio.overview": "Übersicht",
+	"portfolio.positions": "Meine Positionen",
+	"portfolio.empty": "Du hast noch keine Aktien im Depot. Besuche die Börse, um loszulegen.",
+
+	"business.title": "Kapitalia – Unternehmen",
+	"business.locked": "Unternehmen können ab der Karrierestufe „Unternehmer“ erworben werden.",
+	"business.passive-income": "Aktuelles passives Einkommen",
+	"business.owned": "Bereits im Besitz",
+	"business.not-affordable": "Nicht genug Bargeld",
+
+	"missions.title": "Kapitalia – Missionen",
+	"missions.completed-of-total": "%1 von %2 Missionen abgeschlossen",
+	"missions.reward": "Belohnung",
+
+	"ranking.title": "Kapitalia – Rangliste",
+	"ranking.my-rank": "Dein aktueller Rang",
+	"ranking.top100": "Top 100 – Gesamtvermögen",
+
+	"career.stage.employee": "Angestellter",
+	"career.stage.self_employed": "Selbstständig",
+	"career.stage.entrepreneur": "Unternehmer",
+	"career.stage.investor": "Investor",
+	"career.stage.financial_mogul": "Finanzmogul"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "nodebb-plugin-kapitalia",
+  "name": "Kapitalia - Finanz-MMO",
+  "description": "Ein browserbasiertes Finanz-MMO fuer NodeBB. Karriere machen, Aktien handeln, Unternehmen aufbauen.",
+  "url": "https://github.com/example/nodebb-plugin-kapitalia",
+  "library": "./library.js",
+  "hooks": [
+    { "hook": "static:app.load", "method": "init" },
+    { "hook": "static:api.routes", "method": "addApiRoutes" },
+    { "hook": "filter:account/profile.build", "method": "addProfileData" },
+    { "hook": "filter:admin.header.build", "method": "addAdminNavigation" },
+    { "hook": "filter:post.save", "method": "onPostSave" }
+  ],
+  "templates": "templates",
+  "less": [],
+  "scss": ["public/css/kapitalia.scss"],
+  "staticDirs": {
+    "kapitalia": "public"
+  },
+  "scripts": [],
+  "languages": "languages",
+  "nbbpm": {
+    "compat": ">=4.0.0 <5.0.0"
+  }
+}

@@ -1,0 +1,62 @@
+// Kapitalia - dezente Ergaenzung zum Bootstrap-Theme, keine eigene App-Optik.
+
+.kapitalia-page {
+	.kapitalia-card {
+		border-radius: 0.5rem;
+
+		.card-header {
+			font-weight: 600;
+		}
+	}
+}
+
+.kapitalia-stats-bar {
+	background: var(--bs-tertiary-bg, rgba(0, 0, 0, 0.03));
+	border-radius: 0.5rem;
+	padding: 1rem 0.5rem;
+	margin-top: 1rem;
+
+	.kapitalia-stat {
+		.kapitalia-stat-label {
+			font-size: 0.75rem;
+			text-transform: uppercase;
+			opacity: 0.65;
+			letter-spacing: 0.03em;
+		}
+
+		.kapitalia-stat-value {
+			font-size: 1.15rem;
+			font-weight: 700;
+		}
+	}
+}
+
+.kapitalia-nav {
+	.nav-link {
+		border-radius: 2rem;
+		padding: 0.4rem 1rem;
+
+		&.active {
+			background-color: var(--bs-primary);
+			color: #fff;
+		}
+	}
+}
+
+.kapitalia-company-option {
+	transition: border-color 0.15s ease-in-out;
+
+	&:hover {
+		border-color: var(--bs-primary) !important;
+	}
+}
+
+.kapitalia-alerts {
+	.alert {
+		margin-top: 1rem;
+	}
+}
+
+.kapitalia-profile-card {
+	max-width: 100%;
+}
